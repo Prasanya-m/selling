@@ -1,0 +1,21 @@
+.gallery{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    text-align: center;
+}
+.item img{
+     height: 200px;
+     width: 200px;
+     border: 2px solid black;
+     transition: all;
+}
+.item p{
+    margin-top: 8px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+img:hover{
+    transform: scale(1.5);
+    transition: 1s;
+}
